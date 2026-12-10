@@ -43,7 +43,7 @@ A temporary add-on is removed when Firefox restarts; load it again the same way.
 
 ## First observations
 
-On 10 December 2026 a single control search was run for three Albanian coastal destinations (stay 8–11 January 2027, 3 nights, 2 adults, EUR, English, sort order "Our top picks", no account). Among the first 50 results:
+On 10 December 2026 a single control search was run for three Albanian coastal destinations (stay 8–11 January 2027, 3 nights, 2 adults, EUR, English, sort order "Our top picks", no account, regular (non-private) Firefox window). Among the first 50 results:
 
 | | Durrës | Vlorë | Velipojë |
 | --- | --- | --- | --- |
