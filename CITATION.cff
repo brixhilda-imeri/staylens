@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "StayLens"
+version: "0.6"
+date-released: 2026-12-10
+authors:
+  - family-names: "Imeri"
+    given-names: "Brixhilda"
+    affiliation: "Aleksander Moisiu University"
+license: MPL-2.0
+repository-code: "https://github.com/brixhilda-imeri/staylens"
+abstract: "Firefox extension that records scarcity, urgency and social-pressure cues, crossed-out prices and commission-linked badges (Preferred Partner, Preferred Plus, Featured) shown on hotel search pages, together with the search parameters, from pages the researcher opens."
+keywords:
+  - online travel agencies
+  - dark patterns
+  - algorithmic ranking
+  - consumer protection
+  - Albania
