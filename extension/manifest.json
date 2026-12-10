@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "StayLens",
+  "version": "0.6.0",
+  "description": "Shows the urgency messages, scarcity claims and promoted labels shaping hotel search results, and keeps a local log you can export.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "staylens@prototype.local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.booking.com/*",
+        "*://*.airbnb.com/*",
+        "*://*.expedia.com/*",
+        "*://*.hotels.com/*",
+        "*://*.agoda.com/*",
+        "*://*.trivago.com/*"
+      ],
+      "js": ["patterns.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "StayLens",
+    "default_popup": "popup.html"
+  }
+}

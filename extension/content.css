@@ -1,0 +1,94 @@
+.staylens-hit {
+  outline: 2px solid var(--staylens-color, #c92a2a) !important;
+  outline-offset: 2px !important;
+  border-radius: 3px;
+}
+.staylens-off .staylens-hit {
+  outline: none !important;
+}
+
+#staylens-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  width: 230px;
+  padding: 12px 14px;
+  background: #fff;
+  color: #212529;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#staylens-panel .sl-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+#staylens-panel .sl-head > div {
+  display: flex;
+  flex-direction: column;
+}
+#staylens-panel .sl-head .sl-min {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1;
+}
+#staylens-panel.sl-collapsed {
+  width: auto;
+}
+#staylens-panel.sl-collapsed .sl-head {
+  margin-bottom: 0;
+  gap: 12px;
+}
+#staylens-panel.sl-collapsed .sl-body {
+  display: none;
+}
+#staylens-panel .sl-export {
+  margin-bottom: 6px;
+  background: #1971c2;
+  color: #fff;
+  border-color: #1971c2;
+}
+#staylens-panel .sl-msg {
+  margin-top: 6px;
+  color: #2f9e44;
+  font-size: 12px;
+}
+#staylens-panel .sl-head span {
+  color: #6c757d;
+  font-size: 12px;
+}
+#staylens-panel ul {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+}
+#staylens-panel li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+}
+#staylens-panel li b {
+  margin-left: auto;
+}
+#staylens-panel .sl-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+#staylens-panel button {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  background: #f8f9fa;
+  cursor: pointer;
+  font: inherit;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 260px; margin: 0; padding: 14px; font: 13px/1.4 system-ui, sans-serif; color: #212529; }
+    h1 { font-size: 15px; margin: 0 0 4px; }
+    p { margin: 0 0 10px; color: #6c757d; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+    td { padding: 3px 0; }
+    td:last-child { text-align: right; font-weight: 600; }
+    button { width: 100%; padding: 7px; margin-top: 6px; border: 1px solid #ced4da; border-radius: 6px; background: #f8f9fa; cursor: pointer; font: inherit; }
+    button.primary { background: #1971c2; color: #fff; border-color: #1971c2; }
+  </style>
+</head>
+<body>
+  <h1>StayLens</h1>
+  <p id="summary">Loading…</p>
+  <table id="totals"></table>
+  <button id="export" class="primary" type="button">Export log (JSON)</button>
+  <button id="clear" type="button">Clear log</button>
+  <script src="patterns.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
